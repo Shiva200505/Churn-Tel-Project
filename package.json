@@ -1,0 +1,50 @@
+{
+  "name": "telecom-churn-predictor",
+  "version": "1.0.0",
+  "description": "Interactive customer churn prediction for telecom services",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "clean": "rm -rf .next",
+    "generate-data": "node scripts/generateData.js",
+    "train-model": "node scripts/trainModel.js",
+    "setup": "node start.js"
+  },
+  "dependencies": {
+    "autoprefixer": "^10.4.0",
+    "axios": "^1.6.0",
+    "chart.js": "^4.4.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.0",
+    "jspdf": "^2.5.1",
+    "lucide-react": "^0.294.0",
+    "next": "^14.0.0",
+    "postcss": "^8.4.0",
+    "python-shell": "^5.0.0",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.8.0",
+    "tailwindcss": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "churn-prediction",
+    "telecom",
+    "machine-learning",
+    "nextjs",
+    "react"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
